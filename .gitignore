@@ -1,0 +1,8 @@
+﻿.env
+*.pyc
+__pycache__/
+venv/
+.env.example
+# SSH Keys (Never commit private keys!)
+Zhouwenchi534220
+Zhouwenchi534220.pub
